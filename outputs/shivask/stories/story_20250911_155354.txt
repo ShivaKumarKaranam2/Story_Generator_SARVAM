@@ -1,0 +1,1 @@
+[StoryService Error] Failed to generate story: 'TextClient' object has no attribute 'completions'
